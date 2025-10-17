@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ML Game Hub</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🎮 ML Game Hub</h1>
+    <p>Play games & track your cognitive development</p>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="games-tab">Games</button>
+    <button class="tab-btn" data-tab="report-tab">Cognitive Report</button>
+  </nav>
+
+  <main>
+    <!-- Games Tab -->
+    <section id="games-tab" class="tab-content active">
+      <div class="game-cards">
+        <div class="card" onclick="startGame('Game1')">
+          <h2>Game 1</h2>
+          <p>Reaction Challenge</p>
+        </div>
+        <div class="card" onclick="startGame('Game2')">
+          <h2>Game 2</h2>
+          <p>Memory Test</p>
+        </div>
+        <div class="card" onclick="startGame('Game3')">
+          <h2>Game 3</h2>
+          <p>Pattern Recognition</p>
+        </div>
+      </div>
+      <div id="game-container"></div>
+    </section>
+
+    <!-- Cognitive Report Tab -->
+    <section id="report-tab" class="tab-content">
+      <h2>Cognitive Development Report</h2>
+      <canvas id="lineChart" width="400" height="200"></canvas>
+      <canvas id="barChart" width="400" height="200"></canvas>
+      <div id="remarks" class="remarks"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>ML Game Hub © 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
